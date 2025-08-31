@@ -2,5 +2,16 @@
 <img width="500" height="500" alt="el club" src="https://github.com/user-attachments/assets/4ba58def-25fe-4b86-9156-227b17091ba2" />
 
 # 2. Final verbal model
+Movidle es una aplicación web de juego diario, inspirada en la mecánica de Wordle, en la que los jugadores deben adivinar una película secreta del día. Cada jugador dispone de un número limitado de intentos para acertar el título correcto. Después de cada intento, el sistema proporciona retroalimentación visual, basada en colores, que indica el nivel de coincidencia de ciertos atributos de la película propuesta con respecto a la solución correcta. Las pistas consideradas incluyen el género, año de lanzamiento, director y actores principales.
+
+El alcance de este proyecto se limita al desarrollo de una aplicación web que permita a los usuarios jugar a Movidle. Esto incluye la interfaz de usuario, la lógica del juego (validación de intentos y retroalimentación), la base de datos de películas y un sistema para seleccionar la película diaria. Además, el proyecto integrará funcionalidades de registro y autenticación de usuarios, permitiendo a cada jugador tener una cuenta personal. Esto habilitará un sistema de puntaje e historial donde los usuarios podrán ver sus resultados pasados, sus rachas de victorias y su desempeño a lo largo del tiempo. Las funcionalidades de seguimiento, como las estadísticas personales, estarán vinculadas a cada perfil de usuario.
+
+Los actores principales involucrados en este proyecto son:
+
+El Jugador: El usuario que interactúa con la aplicación, ingresa sus suposiciones y recibe retroalimentación.
+
+El Sistema: La lógica de la aplicación que gestiona el juego, selecciona la película diaria, compara los intentos del jugador, proporciona las pistas y administra los perfiles de usuario y sus puntajes.
+
+El principal beneficio de la propuesta es ofrecer un juego entretenido y educativo que fomente el conocimiento cinematográfico de una manera lúdica y desafiante. Al utilizar la lógica deductiva para adivinar la película, los jugadores no solo se divierten, sino que también pueden aprender sobre directores, géneros y actores de forma interactiva.
 # 3. Class diagram
 # 4. Architecture diagram

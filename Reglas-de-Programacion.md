@@ -28,9 +28,9 @@ Para mantener la consistencia del código, nuestro equipo utilizará Black, un f
 ## Flujo de Trabajo y Ramas
 *** main:** Esta es nuestra rama de producción. El código aquí siempre debe estar funcional. No trabajaremos directamente en ella.
 
-*** develop:** Esta rama es para el desarrollo. Todas las nuevas funcionalidades se fusionarán aquí.
+* **develop:** Esta rama es para el desarrollo. Todas las nuevas funcionalidades se fusionarán aquí.
 
-*** Ramas de funcionalidad (feature):** Cada uno de nosotros creará una rama a partir de develop para cada tarea que realicemos. Nombra tus ramas de forma descriptiva, como feature/user-login o feature/movie-logic.
+* **Ramas de funcionalidad (feature):** Cada uno de nosotros creará una rama a partir de develop para cada tarea que realicemos. Nombra tus ramas de forma descriptiva, como feature/user-login o feature/movie-logic.
 
 **Flujo de Trabajo del Equipo**
 1. Crea tu rama de trabajo: Antes de empezar una tarea, haz `checkout `a `develop `y crea una nueva rama: `git checkout -b feature/nombre-de-la-tarea.`

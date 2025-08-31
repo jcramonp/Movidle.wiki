@@ -26,7 +26,7 @@ Para mantener la consistencia del código, nuestro equipo utilizará Black, un f
 
 ***
 ## Flujo de Trabajo y Ramas
-*** main:** Esta es nuestra rama de producción. El código aquí siempre debe estar funcional. No trabajaremos directamente en ella.
+* **main:** Esta es nuestra rama de producción. El código aquí siempre debe estar funcional. No trabajaremos directamente en ella.
 
 * **develop:** Esta rama es para el desarrollo. Todas las nuevas funcionalidades se fusionarán aquí.
 

@@ -14,4 +14,5 @@ El Sistema: La lógica de la aplicación que gestiona el juego, selecciona la pe
 
 El principal beneficio de la propuesta es ofrecer un juego entretenido y educativo que fomente el conocimiento cinematográfico de una manera lúdica y desafiante. Al utilizar la lógica deductiva para adivinar la película, los jugadores no solo se divierten, sino que también pueden aprender sobre directores, géneros y actores de forma interactiva.
 # 3. Class diagram
+<img width="1920" height="1080" alt="Mo" src="https://github.com/user-attachments/assets/f8871aff-b0d0-457b-9c58-6b1f754fc1a6" />
 # 4. Architecture diagram

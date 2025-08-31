@@ -1,4 +1,4 @@
-# Movidle
+# m o v i d l e
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/efaa2edc-66a7-4643-adac-ec2e0e38cab3" />
 
 

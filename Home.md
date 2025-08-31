@@ -3,6 +3,9 @@
 ### Made by:
 - Valentina Castro Pineda
 - Juan Camilo Ramón Perez
+
 [Entregable](Entregable)
+
 [Guia de Estilo](Guia-de-Estilo)
+
 [Reglas de Programacion](Reglas-de-Programacion)

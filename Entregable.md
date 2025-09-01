@@ -10,9 +10,12 @@ Los actores principales involucrados en este proyecto son:
 
 El Jugador: El usuario que interactúa con la aplicación, ingresa sus suposiciones y recibe retroalimentación.
 
+El administrador: Visualiza los intentos de los jugadores y las estadísticas del juego general.
+
 El Sistema: La lógica de la aplicación que gestiona el juego, selecciona la película diaria, compara los intentos del jugador, proporciona las pistas y administra los perfiles de usuario y sus puntajes.
 
-El principal beneficio de la propuesta es ofrecer un juego entretenido y educativo que fomente el conocimiento cinematográfico de una manera lúdica y desafiante. Al utilizar la lógica deductiva para adivinar la película, los jugadores no solo se divierten, sino que también pueden aprender sobre directores, géneros y actores de forma interactiva.
+El principal beneficio de la propuesta es ofrecer un juego entretenido y educativo que fomente la agilidad mental de una manera lúdica y desafiante. Al utilizar la lógica deductiva para adivinar la película, los jugadores no solo se divierten, sino que también pueden aprender sobre directores, géneros y actores de forma interactiva.
+
 # 3. Class diagram
 <img width="1213" height="1080" alt="Mo" src="https://github.com/user-attachments/assets/231e3d25-aeea-471f-b29c-bd8b524aa436" />
 

@@ -23,3 +23,4 @@ El principal beneficio de la propuesta es ofrecer un juego entretenido y educati
 
 # 4. Architecture diagram
 <img width="1047" height="753" alt="image" src="https://github.com/user-attachments/assets/83870636-bac4-4333-baa9-dad154194d36" />
+[link to architecture diagram] (https://www.canva.com/design/DAGxq4-b70E/itrr9K32ft70tpAsvNuPwg/edit?utm_content=DAGxq4-b70E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)

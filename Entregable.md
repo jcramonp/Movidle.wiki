@@ -18,5 +18,7 @@ El principal beneficio de la propuesta es ofrecer un juego entretenido y educati
 
 # 3. Class diagram
 <img width="1213" height="1080" alt="Mo" src="https://github.com/user-attachments/assets/231e3d25-aeea-471f-b29c-bd8b524aa436" />
+<img width="1267" height="1680" alt="mermaid-diagram-2025-09-07-160609" src="https://github.com/user-attachments/assets/50d740a0-030c-43c4-9465-8f710e111249" />
+
 
 # 4. Architecture diagram

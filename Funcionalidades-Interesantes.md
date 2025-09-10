@@ -132,7 +132,7 @@ Archivos implicados
 
 * * * * *
 
-2) Buscador con autocompletar 
+## 2) Buscador con autocompletar 
 
 **Qué ve el jugador**
 

@@ -1,7 +1,7 @@
 ## Guía de Estilo de Programación
 Para mantener la consistencia del código, nuestro equipo utilizará Black, un formateador de código Python, que aplica automáticamente un estilo estándar y uniforme. Esto elimina la necesidad de discutir las reglas de formato, permitiéndonos enfocarnos en la lógica del negocio.
 
-**Cómo Usar Black**
+### Cómo Usar Black
 
 **1. Instalación:** Primero, asegúrate de que Black esté instalado en tu entorno virtual. Si aún no lo está, usa el siguiente comando en tu terminal:
 `pip install black`

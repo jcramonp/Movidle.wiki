@@ -1,7 +1,4 @@
-# Funcionalidades destacadas
-
-1) Motor del juego (adivinanza + feedback tipo Wordle)
-======================================================
+# 1) Motor del juego (adivinanza + feedback tipo Wordle)
 
 **Qué ve el jugador**
 

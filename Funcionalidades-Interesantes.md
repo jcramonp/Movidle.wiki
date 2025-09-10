@@ -29,4 +29,4 @@
 **Datos clave**
 
 -   Modelos: `Pelicula`, `Partida`, `Intento`, `Feedback`, `PeliculaDelDia` (o config equivalente).
--   Reglas de color/flechas viven en `game_service.py` (comparadores por atributo):
+-   Reglas de color/flechas viven en `game_service.py` (comparadores por atributo).

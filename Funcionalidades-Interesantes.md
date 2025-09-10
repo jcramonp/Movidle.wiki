@@ -34,23 +34,18 @@ Archivos implicados
 -   **`game_view`** (prepara partida del día, intentos y revelación cuando termina):
     -   Definición y cuerpo: **líneas 37--65**
     -   Selección de "secreta": **línea 46** (llama a `seleccionar_pelicula_diaria`)
-    -   Cálculo de intentos restantes y envío al template: **líneas 43--48**
+    -   Cálculo de intentos restantes y envío al template: **líneas 61--65**
 
 -   **`api_registrar_intento`** (recibe un intento por POST y responde JSON con colores/estado):
-    -   Decoradores y firma: **líneas 89--91**
-    -   Si la partida ya terminó → devolver revelación: **líneas 95--105**
-    -   Resolver película recibida (`pelicula_id` o `titulo`): **líneas 106--117**
-    -   Registrar intento (llama a servicio) y manejar errores: **líneas 119--135**
-    -   Si terminó (ganó/perdió), incluir revelación en la respuesta: **líneas 136--141**
-    -   Respuesta JSON (número de intento, colores, estado, restantes...): **líneas 143--154**
+    -   Si la partida ya terminó → devolver revelación: **líneas 160--170**
+    -   Resolver película recibida (`pelicula_id` o `titulo`): **líneas 173--183**
+    -   Registrar intento (llama a servicio) y manejar errores: **líneas 186--198**
+    -   Respuesta JSON (número de intento, colores, estado, restantes...): **líneas 207--227**
 
 -   **`api_autocomplete`** (sugerencias para el buscador):
-    -   Firma y docstring: **líneas 158--166**
-    -   Parseo de `q` y `limit`: **líneas 167--171**
+    -   Parseo de `q` y `limit`: **líneas 250--257**
     -   Sin query → vacío: **líneas 173--175**
-    -   Prioriza `istartswith` y luego `icontains` sin duplicar: **líneas 176--188**
-
-    -   Retorno JSON: **línea 189**
+    -   Retorno JSON: **línea 274**
 
 * * * * *
 
@@ -58,51 +53,29 @@ Archivos implicados
 ===============================================
 
 **`moviegame/services/game_service.py`**
-
 -   Normalizaciones auxiliares:
-
-    -   `_norm`: **líneas 26--30**
-
-    -   `_apellido`: **líneas 31--35**
-
--   Selección determinística de "película del día" (si no usas selección manual):
-
-    -   `seleccionar_pelicula_diaria`: **líneas 36--45**
+    -   `_norm`: **líneas 54--57**
 
 -   **Comparadores (colores) por atributo**:
-
     -   **Año** (`VERDE` exacto, `AMARILLO` ±2, `GRIS` resto):\
-        `_color_anio`: **líneas 46--52**
-
+        `_color_anio`: **líneas 98--100**
     -   **Género** (principal igual → `VERDE`; comparten alguno → `AMARILLO`; si no → `GRIS`):\
-        `_color_genero`: **líneas 53--61** (devuelve `GRIS` si faltan datos: **líneas 56--57**)
-
+        `_color_genero`: **líneas 108--100** (devuelve `GRIS` si faltan datos: **líneas 56--57**)
     -   **Director** (igual → `VERDE`; mismo apellido → `AMARILLO`; si no → `GRIS`):\
-        `_color_director`: **líneas 64--69**
-
+        `_color_director`: **líneas 128--129**
     -   **Actores** (≥2 en común → `VERDE`; 1 en común → `AMARILLO`; 0 → `GRIS`):\
-        `_color_actores`: **líneas 71--79**
+        `_color_actores`: **líneas 131--140**
 
 -   **Registro del intento** (crea `Intento`, calcula colores, guarda `Feedback`, actualiza estado/racha):
-
     -   Firma: **línea 82**
-
     -   Obtener/crear partida del día: **líneas 84--89**
-
     -   Cortar si ya terminó: **líneas 90--93**
-
     -   Número de intento y tope: **líneas 94--100**
-
     -   Crear `Intento`: **líneas 101--103**
-
     -   Calcular colores por atributo: **líneas 105--108**
-
     -   Determinar acierto total (todos verdes): **líneas 110--115**
-
     -   Crear **`Feedback`**: **líneas 117--122**
-
     -   Actualizar estado y rachas: **líneas 124--135**
-
     -   Guardar estado de partida y **retorno estructurado**: **líneas 136--146**
 
 * * * * *

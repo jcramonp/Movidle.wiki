@@ -67,51 +67,39 @@ Archivos implicados
         `_color_actores`: **líneas 131--140**
 
 -   **Registro del intento** (crea `Intento`, calcula colores, guarda `Feedback`, actualiza estado/racha):
-    -   Firma: **línea 82**
-    -   Obtener/crear partida del día: **líneas 84--89**
-    -   Cortar si ya terminó: **líneas 90--93**
     -   Número de intento y tope: **líneas 94--100**
     -   Crear `Intento`: **líneas 101--103**
-    -   Calcular colores por atributo: **líneas 105--108**
-    -   Determinar acierto total (todos verdes): **líneas 110--115**
-    -   Crear **`Feedback`**: **líneas 117--122**
-    -   Actualizar estado y rachas: **líneas 124--135**
-    -   Guardar estado de partida y **retorno estructurado**: **líneas 136--146**
+    -   Calcular colores por atributo: **líneas 187--193**
+    -   Determinar acierto total (todos verdes): **línea 196**
+    -   Crear **`Feedback`**: **líneas 199--209**
+    -   Actualizar estado y rachas: **líneas 212--222**
+    -   Guardar estado de partida y **retorno estructurado**: **líneas 224--236**
 
 * * * * *
 
 4) Modelos (persistencia intento/feedback)
-==========================================
 
 **`moviegame/models.py`**
-
 -   **Enums** (colores y estado):
-
-    -   `ColorCategoria`: **líneas 8--11**
-
-    -   `EstadoPartida`: **líneas 13--15**
+    -   `ColorCategoria`: **líneas 10--13**
+    -   `EstadoPartida`: **líneas 15--18**
 
 -   **Pelicula** (datos base y helpers `lista_generos` / `lista_actores`):\
-    **líneas 19--39**
+    **líneas 29--44**
 
 -   **Partida** (una por jugador y día):\
     **líneas 51--66**\
     (unicidad por jugador+fecha: **línea 60**, intentos máximos: **línea 56**)
 
 -   **Intento** (N por partida, numerados):\
-    **líneas 67--79**
+    **líneas |94--98*
 
 -   **Feedback** (1 a 1 con Intento; colores por atributo + `es_correcto`):\
-    **líneas 81--90**
-
-    -   Campos de color: **líneas 83--86**
-
-    -   Flag de acierto: **línea 87**
+    **líneas 110--147**
 
 > Estas clases son las que el servicio crea/lee para registrar los intentos y devolver los colores al front.
 
 * * * * *
-
 5) Template del juego (UI + llamadas AJAX)
 ==========================================
 

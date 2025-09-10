@@ -24,6 +24,20 @@ Para mantener la consistencia del código, nuestro equipo utilizará Black, un f
 
 * Ahora, para formatear un archivo, haz clic derecho y selecciona External Tools > Black. Para mayor comodidad, puedes asignar un atajo de teclado en Settings > Keymap.
 
+
+### Qué hace
+- **Límites de línea**: ajusta a **88 caracteres** por defecto; rompe líneas antes de operadores binarios.
+- **Comillas**: normaliza a **dobles** (`"..."`) salvo que introduciría más escapes.
+- **Espacios**: aplica PEP 8 (tras comas, alrededor de `:` en dicts y `->` en type hints, etc.).
+- **Estructuras largas**: divide llamadas/listas/dicts en varias líneas con **coma final** para diffs limpios.
+- **Saltos de línea e indentación**: 4 espacios; **2** entre funciones top-level, **1** entre métodos; **newline final**.
+- **Limpieza**: elimina `;`, paréntesis innecesarios y separa múltiples sentencias en una misma línea.
+- **Literales**: ordena prefijos de strings (p. ej., `rf""`) y estandariza algunos literales sin cambiar el significado.
+
+> **Lo que NO hace**: no reordena imports, no borra código muerto ni “optimiza” (eso es cosa de `isort`, `ruff`, etc.).
+
+
+
 ***
 ## Flujo de Trabajo y Ramas
 * **main:** Esta es nuestra rama de producción. El código aquí siempre debe estar funcional. No trabajaremos directamente en ella.

@@ -50,7 +50,6 @@ Archivos implicados
 * * * * *
 
 3) Servicios (lógica de dominio / comparadores)
-===============================================
 
 **`moviegame/services/game_service.py`**
 -   Normalizaciones auxiliares:
@@ -75,7 +74,6 @@ Archivos implicados
     -   Actualizar estado y rachas: **líneas 212--222**
     -   Guardar estado de partida y **retorno estructurado**: **líneas 224--236**
 
-* * * * *
 
 4) Modelos (persistencia intento/feedback)
 
@@ -101,7 +99,6 @@ Archivos implicados
 
 * * * * *
 5) Template del juego (UI + llamadas AJAX)
-==========================================
 
 **`moviegame/templates/moviegame/game.html`**
 
@@ -132,3 +129,54 @@ Archivos implicados
     -   Función JS `mostrarRevelacion(...)`: **líneas 11--18**
 
     -   Caja de revelación (card) con título/poster: **líneas 119--124**
+
+* * * * *
+
+2) Buscador con autocompletar 
+
+**Qué ve el jugador**
+
+-   Al tipear en el input, debajo aparece una **lista de sugerencias** de películas que empiezan/contienen ese texto (debounced).
+-   Click/Enter sobre una sugerencia la **inyecta como intento**.
+
+**Archivos implicados**
+
+1) Routing (URL de la API)  
+moviegame/urls.py
+
+Línea 18 → registra el endpoint JSON del autocompletado:
+ 
+path("api/autocomplete/", views.api_autocomplete, name="api_autocomplete"),
+
+2) Backend 
+
+moviegame/views.py
+
+Líneas 242–274 → implementación completa de api_autocomplete:
+
+264: primera pasada → títulos que empiezan con q (istartswith), ordenados alfabéticamente, hasta limit.
+
+267–272: segunda pasada (si quedan cupos) → títulos que contienen q (icontains), excluyendo los ya añadidos para no duplicar, hasta completar limit.
+
+274: retorna JsonResponse({"results": results}) con id, titulo, anio.
+
+Este endpoint es el que consume el front al teclear en el input.
+
+3) Frontend (input, lista, y eventos)
+
+moviegame/templates/moviegame/game.html
+
+Input de búsqueda:
+
+Línea 84 → <input id="titulo" ... />
+
+Lógica JS de entrada y renderizado de opciones:
+
+Líneas 32–90 → DOMContentLoaded registra el handler del input:
+
+85: llama const res = await autocomplete(q); (ver nota abajo).
+
+75–80: limpia contenedor y pinta las opciones (.cell con “Título (Año)”).
+Al hacer click en una opción: setea el valor del input y llama enviar(it.id, null).
+
+Este bloque es el que dibuja la lista de sugerencias según la respuesta JSON.

@@ -1,5 +1,4 @@
 # 1. Team logo
-<img width="500" height="500" alt="el club" src="https://github.com/user-attachments/assets/4ba58def-25fe-4b86-9156-227b17091ba2" />
 
 # 2. Final verbal model
 Movidle es una aplicación web de juego diario, inspirada en la mecánica de Wordle, en la que los jugadores deben adivinar una película secreta del día. Cada jugador dispone de un número limitado de intentos para acertar el título correcto. Después de cada intento, el sistema proporciona retroalimentación visual, basada en colores, que indica el nivel de coincidencia de ciertos atributos de la película propuesta con respecto a la solución correcta. Las pistas consideradas incluyen año, genero, director, actores principales, duración y rating en imdb.
